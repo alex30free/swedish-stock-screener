@@ -1,15 +1,15 @@
 {
-  "updated": "2026-11-28T00:40:54.791596Z",
-  "universe_count": 441,
+  "updated": "2026-12-05T00:06:43.371772Z",
+  "universe_count": 436,
   "stocks": [
     {
       "rank": 1,
       "ticker": "SWED-A",
       "name": "Swedbank AB (publ)",
       "sector": "Financial Services",
-      "volatility": 18.25,
-      "momentum": 49.68,
-      "div_yield": 4.99,
+      "volatility": 18.27,
+      "momentum": 53.7,
+      "div_yield": 5.0,
       "score": 93
     },
     {
@@ -17,8 +17,8 @@
       "ticker": "DNBO",
       "name": "DNB Bank ASA",
       "sector": "Unknown",
-      "volatility": 18.77,
-      "momentum": 30.97,
+      "volatility": 18.75,
+      "momentum": 32.82,
       "div_yield": 8.04,
       "score": 91
     },
@@ -28,8 +28,8 @@
       "name": "Telia Company AB (publ)",
       "sector": "Communication Services",
       "volatility": 20.0,
-      "momentum": 36.35,
-      "div_yield": 4.02,
+      "momentum": 39.28,
+      "div_yield": 4.01,
       "score": 88
     },
     {
@@ -37,70 +37,70 @@
       "ticker": "ORES",
       "name": "Investment AB Ãresund (publ)",
       "sector": "Financial Services",
-      "volatility": 20.5,
-      "momentum": 34.27,
-      "div_yield": 5.12,
-      "score": 87
+      "volatility": 20.79,
+      "momentum": 37.83,
+      "div_yield": 4.77,
+      "score": 84
     },
     {
       "rank": 5,
       "ticker": "SHB-B",
       "name": "Svenska Handelsbanken AB (publ)",
       "sector": "Financial Services",
-      "volatility": 20.25,
-      "momentum": 26.1,
-      "div_yield": 3.16,
+      "volatility": 20.13,
+      "momentum": 29.4,
+      "div_yield": 3.18,
       "score": 81
     },
     {
       "rank": 6,
-      "ticker": "TRAC-B",
-      "name": "AB Traction",
-      "sector": "Financial Services",
-      "volatility": 17.09,
-      "momentum": 15.58,
-      "div_yield": 3.14,
-      "score": 79
-    },
-    {
-      "rank": 7,
       "ticker": "SEB-A",
       "name": "Skandinaviska Enskilda Banken AB (publ)",
       "sector": "Financial Services",
       "volatility": 20.93,
-      "momentum": 22.79,
-      "div_yield": 3.96,
-      "score": 78
+      "momentum": 26.22,
+      "div_yield": 4.04,
+      "score": 79
     },
     {
-      "rank": 8,
+      "rank": 7,
       "ticker": "INVE-B",
       "name": "Investor AB (publ)",
       "sector": "Financial Services",
-      "volatility": 17.14,
-      "momentum": 37.26,
-      "div_yield": 1.33,
+      "volatility": 17.2,
+      "momentum": 39.28,
+      "div_yield": 1.34,
+      "score": 77
+    },
+    {
+      "rank": 8,
+      "ticker": "TEL2-B",
+      "name": "Tele2 AB (publ)",
+      "sector": "Communication Services",
+      "volatility": 20.55,
+      "momentum": 13.95,
+      "div_yield": 6.49,
       "score": 77
     },
     {
       "rank": 9,
-      "ticker": "KAPIAB",
-      "name": "KallebÃ¤ck Property Invest AB (publ)",
+      "ticker": "SOLNA",
+      "name": "Solnaberg Property AB (publ)",
       "sector": "Real Estate",
-      "volatility": 10.42,
-      "momentum": 5.56,
-      "div_yield": 5.97,
-      "score": 77
+      "volatility": 15.6,
+      "momentum": 4.76,
+      "div_yield": 6.81,
+      "score": 76
     },
     {
       "rank": 10,
-      "ticker": "TEL2-B",
-      "name": "Tele2 AB (publ)",
-      "sector": "Communication Services",
-      "volatility": 20.51,
-      "momentum": 11.57,
-      "div_yield": 6.44,
-      "score": 76
+      "ticker": "KAPIAB",
+      "name": "KallebÃ¤ck Property Invest AB (publ)",
+      "sector": "Real Estate",
+      "volatility": 10.43,
+      "momentum": 4.51,
+      "div_yield": 5.91,
+      "score": 75
     }
   ]
 }
